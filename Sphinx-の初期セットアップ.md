@@ -5,7 +5,7 @@
 Winodws の公式Pythonをインストールすると `System32` とかパスの通った場所に `py.exe` が入ります。
 
 ```
-venv$ py -m pip install -r requirements.txt
+ps1$ py -m pip install -r requirements.txt
 ```
 
 `PYTHON_INSTALL\Scripts` に sphinx とかが入ります。
